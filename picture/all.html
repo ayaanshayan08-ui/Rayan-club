@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#020b1f;
+color:white;
+overflow-x:hidden;
+}
+
+.navbar{
+background:#020817;
+padding:14px 0;
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.navbar-brand{
+font-size:15px;
+font-weight:600;
+color:#00cfff !important;
+}
+
+.nav-link{
+color:#d7e6ff !important;
+font-size:13px;
+margin-left:15px;
+transition:0.3s;
+}
+
+.nav-link:hover{
+color:#00cfff !important;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(2,8,23,.85),rgba(2,8,23,.95)),
+url('back.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:62px;
+font-weight:700;
+color:#00cfff;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+line-height:1.8;
+color:#c0d3f0;
+}
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#020b2d;
+      color:white;
+    }
+
+    .section{
+      width:100%;
+      padding:70px 60px;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .title h1{
+      color:#00bfff;
+      font-size:58px;
+      margin-bottom:15px;
+    }
+
+    .title p{
+      color:#c9c9c9;
+      font-size:22px;
+    }
+
+    .cards{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      width:400px;
+      background:#07163d;
+      border-radius:18px;
+      overflow:hidden;
+      border:1px solid #004f7a;
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 25px rgba(0,191,255,0.4);
+    }
+
+    .card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .content{
+      padding:25px;
+    }
+
+    .content h2{
+      color:#00d9ff;
+      font-size:22px;
+      margin-bottom:18px;
+    }
+
+    .content p{
+      color:#cfcfcf;
+      line-height:1.7;
+      font-size:18px;
+      margin-bottom:20px;
+    }
+
+    .info{
+      margin-bottom:12px;
+      font-size:17px;
+      line-height:1.6;
+      color:#bfbfbf;
+    }
+
+    .info span{
+      color:#00e1ff;
+      font-weight:bold;
+    }
+
+    @media(max-width:1300px){
+      .cards{
+        flex-direction:column;
+        align-items:center;
+      }
+
+      .card{
+        width:90%;
+      }
+    }
+
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#000f2b;
+    color:white;
+    padding:60px 80px;
+}
+
+/* Heading */
+
+.heading{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.heading h1{
+    color:#00aaff;
+    font-size:60px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.heading p{
+    color:#b5b5b5;
+    font-size:22px;
+}
+
+/* Cards */
+
+.cards{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:410px;
+    background:#0d1b3d;
+    border-radius:18px;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.content{
+    padding:25px;
+}
+
+.content h2{
+    color:#00cfff;
+    font-size:28px;
+    margin-bottom:18px;
+}
+
+.content p{
+    color:#b9b9b9;
+    line-height:1.8;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.info{
+    margin-top:10px;
+}
+
+.info p{
+    margin-bottom:12px;
+    font-size:17px;
+}
+
+.info span{
+    color:#00d9ff;
+    font-weight:bold;
+}
+</style>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">RYAN Sports Club</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#indoor">Indoor</a></li>
+<li class="nav-item"><a class="nav-link" href="#outdoor">Outdoor</a></li>
+<li class="nav-item"><a class="nav-link" href="#recreation">Recreation</a></li>
+<li class="nav-item"><a class="nav-link" href="#membership">Membership</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<section class="hero" id="home">
+<div class="container">
+<h1>Welcome to RYAN Sports Club</h1>
+<p>Experience world class sports and health facilities designed for champions. Train with the best, achieve your goals, and join a community of excellence.</p>
+<div class="mt-4">
+<button class="btn-main  btn btn-primary">Join Membership</button>
+<button class="btn-outline-custom  btn btn-outline-primary">Explore Sports</button>
+</div>
+</div>
+</section>
+
+<section class="section">
+
+    <div class="title">
+      <h1>Indoor Sports</h1>
+      <p>State-of-the-art indoor facilities for year-round training and competition</p>
+    </div>
+
+    <div class="cards">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1200&auto=format&fit=crop" alt="">
+
+        <div class="content">
+          <h2>Table Tennis</h2>
+
+          <p>
+            Professional tables with Olympic-standard equipment for serious players and beginners alike.
+          </p>
+
+          <div class="info">
+            <span>Timings:</span> 6 AM - 10 PM Daily
+          </div>
+
+          <div class="info">
+            <span>Famous Players:</span> Ma Long, Fan Zhendong, Mima Ito
+          </div>
+
+          <div class="info">
+            <span>Rules:</span> First to 11 points wins, must win by 2 points
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1200&auto=format&fit=crop" alt="">
+
+        <div class="content">
+          <h2>Basketball</h2>
+
+          <p>
+            Full-size indoor courts with premium flooring and professional-grade hoops.
+          </p>
+
+          <div class="info">
+            <span>Timings:</span> 5 AM - 11 PM Daily
+          </div>
+
+          <div class="info">
+            <span>Famous Players:</span> LeBron James, Stephen Curry, Kevin Durant
+          </div>
+
+          <div class="info">
+            <span>Rules:</span> 4 quarters of 12 minutes, 5 players per team
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?q=80&w=1200&auto=format&fit=crop" alt="">
+
+        <div class="content">
+          <h2>Badminton</h2>
+
+          <p>
+            Multiple courts with excellent ventilation and lighting for optimal play conditions.
+          </p>
+
+          <div class="info">
+            <span>Timings:</span> 6 AM - 10 PM Daily
+          </div>
+
+          <div class="info">
+            <span>Famous Players:</span> Viktor Axelsen, An Se-young, Kento Momota
+          </div>
+
+          <div class="info">
+            <span>Rules:</span> Best of 3 games to 21 points, rally scoring
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <div class="heading">
+    <h1>Outdoor Sports</h1>
+    <p>Professional outdoor facilities for the ultimate sports experience</p>
+</div>
+
+<div class="cards">
+
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=1200&auto=format&fit=crop" alt="Cricket">
+
+        <div class="content">
+            <h2>Cricket</h2>
+
+            <p>
+                International-standard cricket ground with turf wickets and practice nets.
+            </p>
+
+            <div class="info">
+                <p><span>Timings:</span> 6 AM - 8 PM Daily</p>
+
+                <p><span>Famous Players:</span> Virat Kohli, Steve Smith, Joe Root</p>
+
+                <p><span>Rules:</span> 11 players, T20/ODI/Test formats available</p>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518604666860-9ed391f76460?q=80&w=1200&auto=format&fit=crop" alt="Football">
+
+        <div class="content">
+            <h2>Football</h2>
+
+            <p>
+                FIFA-standard football field with premium artificial turf and floodlights.
+            </p>
+
+            <div class="info">
+                <p><span>Timings:</span> 5 AM - 10 PM Daily</p>
+
+                <p><span>Famous Players:</span> Lionel Messi, Cristiano Ronaldo, Mbappé</p>
+
+                <p><span>Rules:</span> 11 players, 90 minutes (2 × 45 min halves)</p>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?q=80&w=1200&auto=format&fit=crop" alt="Tennis">
+
+        <div class="content">
+            <h2>Tennis</h2>
+
+            <p>
+                Hard and clay courts with professional-grade surfaces for all skill levels.
+            </p>
+
+            <div class="info">
+                <p><span>Timings:</span> 6 AM - 9 PM Daily</p>
+
+                <p><span>Famous Players:</span> Novak Djokovic, Carlos Alcaraz, Iga Świątek</p>
+
+                <p><span>Rules:</span> Best of 3 or 5 sets, 6 games per set</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
